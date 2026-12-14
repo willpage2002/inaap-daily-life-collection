@@ -24,3 +24,7 @@ The template repository features four objects from the University of Idaho Libra
 For full details of creating your own collection site, visit [CollectionBuilder Documentation](https://collectionbuilder.github.io/cb-docs/)!
 
 {% include feature/image.html objectid="demo_001" width="75" %} 
+
+## A Brief History of the INAAP
+
+Introduces the content and context of the collection.
