@@ -51,7 +51,7 @@ map-cluster-radius: 25 # size of clusters, from ~ 10 to 80
 ##########
 # TIMELINE PAGE
 #
-year-navigation: "1944;1954;1955;1964;1972;1973;1974;1975;1981" # set years to appear in dropdown nav, leave blank to auto gen
+year-navigation: # set years to appear in dropdown nav, leave blank to auto gen
 year-nav-increment: 5 # set increments when auto gen nav years
 
 ##########
