@@ -8,7 +8,7 @@ credits: true
 
 ## A Brief History of the INAAP
 
-Lend-Lease Act of 1941, approving the lend or lease of supplies to nations “vital to the defense of the United States” would serve as the nail in the coffin for U.S. involvement in the Second World War (National Archives n.d.). The ordnance system, created to defer payment, led to the creation of a smokeless powder plant was established in Charlestown, Indiana for ammunition production. Existing factors contributed to this strategic decision, such as population, combined resources, transportation networks, skilled labor, education opportunities, diverse industry, and adept abilities of the politicians in the state.
+The Lend-Lease Act of 1941, approving the lend or lease of supplies to nations “vital to the defense of the United States” would serve as the nail in the coffin for U.S. involvement in the Second World War (National Archives n.d.). The ordnance system, created to defer payment, led to the creation of a smokeless powder plant was established in Charlestown, Indiana for ammunition production. Existing factors contributed to this strategic decision, such as population, combined resources, transportation networks, skilled labor, education opportunities, diverse industry, and adept abilities of the politicians in the state.
 
 Before this, there had only been two major military installations in the state, an atmosphere which helped contribute to the INAAP’s establishment (Turner 1956, 4). The town’s development was in large part due to the factory’s presence, bringing large road improvements, their first sewage system, as well as a couple housing projects that still stand to this day (Indiana Historical Bureau of the Indiana State Library, 2016). 
 
